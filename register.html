@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blood Donor App</title>
+    <style>
+        
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Blood Donor App</h1>
+    </header>
+
+    <main>
+        <section class="intro">
+            <p>Join our mission to save lives! Register as a blood donor and help those in need.</p>
+            <a href="#register" class="btn">Register Now</a>
+        </section>
+
+        <section id="register">
+            <form>
+                <h2>Donor Registration</h2>
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" placeholder="Your full name" required>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="Your email" required>
+
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" placeholder="Your phone number" required>
+
+                <label for="blood">Blood Type</label>
+                <select id="blood" name="blood" required>
+                    <option value="">Select Blood Type</option>
+                    <option value="A+">A+</option>
+                    <option value="A-">A-</option>
+                    <option value="B+">B+</option>
+                    <option value="B-">B-</option>
+                    <option value="O+">O+</option>
+                    <option value="O-">O-</option>
+                    <option value="AB+">AB+</option>
+                    <option value="AB-">AB-</option>
+                </select>
+
+                <button type="submit">Submit</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        &copy; 2025 Blood Donor App. All rights reserved.
+    </footer>
+</body>
+</html>
